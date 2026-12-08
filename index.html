@@ -86,8 +86,8 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark bg-opacity-75 backdrop-blur border-bottom border-white border-opacity-10 py-3 transition-all" id="mainNavbar">
         <div class="container">
             <!-- Logo da Empresa -->
-            <a class="navbar-brand fw-bold fs-4 d-flex align-items-center gap-2 text-white" href="#">
-                <i class="fa-solid fa-cube text-primary"></i> Optigrid
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <img src="imagens/logo_azul.png" alt="Optigrid" height="80">
             </a>
 
             <!-- Botão Menu Mobile -->
@@ -111,7 +111,12 @@
                         <a class="nav-link text-white-50 hover-text-white" href="#depoimentos">Avaliações</a>
                     </li>
                 </ul>
-                <div class="ms-lg-3">
+                <div class="ms-lg-3 d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0">
+                    <!-- Novo Botão Dashboard na Navbar -->
+                    <a href="cadastro.html" class="btn btn-outline-info rounded-pill px-4 py-2 fw-semibold shadow-sm">
+                        <i class="fa-solid fa-chart-line me-1"></i> Dashboard
+                    </a>
+                    
                     <a href="#contato" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold shadow-sm text-white">
                         Fale Conosco
                     </a>
@@ -138,7 +143,7 @@
 
                     <!-- Título Principal de Impacto -->
                     <h1 class="display-4 fw-bold text-white mb-4 lh-tight">
-                        Eleve a eficiência do seu negócio com <span class="text-primary">tecnologia de ponta</span>.
+                        Eleve a eficiência do seu negócio com <span class="text-info">tecnologia de ponta</span>.
                     </h1>
 
                     <!-- Subtítulo Explicativo -->
@@ -148,6 +153,11 @@
 
                     <!-- Botões de Ação (CTAs) -->
                     <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+                        <!-- Novo Botão Dashboard -->
+                        <a href="cadastro.html" class="btn btn-info btn-lg rounded-pill px-4 py-3 fw-semibold shadow text-white">
+                            <i class="fa-solid fa-chart-line me-2"></i> Dashboard
+                        </a>
+                        
                         <a href="#servicos" class="btn btn-primary btn-lg rounded-pill px-4 py-3 fw-semibold shadow">
                             Conhecer Nossos Serviços <i class="fa-solid fa-arrow-right ms-2 small"></i>
                         </a>
@@ -177,17 +187,6 @@
                             <img src="https://ead.unimar.br/wp-content/uploads/2025/11/Engenharia-de-Automacao-e-Controle-1536x861.jpg" class="w-100 h-100 object-fit-cover" alt="Engenharia e Inovação Optigrid">
                             <!-- Gradiente de sobreposição interno na foto -->
                             <div class="position-absolute inset-0 bg-dark opacity-25"></div>
-                        </div>
-
-                        <!-- Card Flutuante Interativo de Confiabilidade -->
-                        <div class="position-absolute bottom-0 start-0 translate-middle-x ms-4 mb-4 bg-dark bg-opacity-75 backdrop-blur p-3 rounded-4 border border-white border-opacity-15 shadow-lg d-flex align-items-center gap-3">
-                            <div class="bg-success text-white rounded-3 d-flex align-items-center justify-content-center" style="width: 45px; height: 45px; font-size: 1.2rem;">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            <div>
-                                <h6 class="fw-bold text-white mb-0 small">Sistemas Certificados</h6>
-                                <p class="text-light opacity-75 mb-0" style="font-size: 0.75rem;">Normas técnicas rigorosas</p>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -441,10 +440,10 @@
                 <!-- Integrante 1 -->
                 <div class="col-md-4 col-lg-4">
                     <div class="card team-card p-4 text-center h-100">
-                        <img src="karol.jpeg" alt="Karoline" class="team-img mb-3">
+                        <img src="imagens/karol.jpeg" alt="Karoline" class="team-img mb-3">
                         <h5 class="fw-bold mb-1">Karoline</h5>
                         <p class="text-primary small fw-semibold mb-2">CEO & Engenheira de Software</p>
-                        <p class="text-muted small mb-3">Muitos anos de experiência liderando projetos de grande porte em automação.</p>
+                        <p class="text-muted small mb-3">Mais de 15 anos de experiência liderando projetos de grande porte em automação.</p>
                         <div class="social-icons fs-5">
                             <a href="https://www.linkedin.com/in/karoline-marques-433089436?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="me-2" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
                             <a href="#"><i class="fa-solid fa-envelope"></i></a>
@@ -455,7 +454,7 @@
                 <!-- Integrante 2 -->
                 <div class="col-md-4 col-lg-4">
                     <div class="card team-card p-4 text-center h-100">
-                        <img src="manu.jpeg" alt="Manuela Alves" class="team-img mb-3">
+                        <img src="imagens/manu.jpeg" alt="Manuela Alves" class="team-img mb-3">
                         <h5 class="fw-bold mb-1">Manuela Alves</h5>
                         <p class="text-primary small fw-semibold mb-2">Engenheira Eletricista & Desenvolvedora Backend</p>
                         <p class="text-muted small mb-3">Especialista em integração de sistemas inteligentes, redes e infraestrutura predial.</p>
@@ -469,7 +468,7 @@
                 <!-- Integrante 3 -->
                 <div class="col-md-4 col-lg-4">
                     <div class="card team-card p-4 text-center h-100">
-                        <img src="hm.jpeg" alt="Henrique" class="team-img mb-3">
+                        <img src="imagens/hm.jpeg" alt="Henrique" class="team-img mb-3">
                         <h5 class="fw-bold mb-1">Henrique</h5>
                         <p class="text-primary small fw-semibold mb-2">Técnico em Energias Renováveis & Gestor de Eficiência Energética</p>
                         <p class="text-muted small mb-3">Responsável pela execução técnica dos projetos de segurança e quadros de comando.</p>
@@ -483,7 +482,7 @@
                 <!-- Integrante 4 -->
                 <div class="col-md-4 col-lg-4">
                     <div class="card team-card p-4 text-center h-100">
-                        <img src="juan.jpeg" alt="Juan Pablo" class="team-img mb-3">
+                        <img src="imagens/juan.jpeg" alt="Juan Pablo" class="team-img mb-3">
                         <h5 class="fw-bold mb-1">Juan Pablo</h5>
                         <p class="text-primary small fw-semibold mb-2">Arquiteto de Soluções Smart</p>
                         <p class="text-muted small mb-3">Focado em entregar interfaces intuitivas e conectividade para automação residencial.</p>
@@ -497,7 +496,7 @@
                 <!-- Integrante 5 -->
                 <div class="col-md-4 col-lg-4">
                     <div class="card team-card p-4 text-center h-100">
-                        <img src="joao.jpeg" alt="João Pedro" class="team-img mb-3">
+                        <img src="imagens/joao.jpeg" alt="João Pedro" class="team-img mb-3">
                         <h5 class="fw-bold mb-1">João Pedro</h5>
                         <p class="text-primary small fw-semibold mb-2">Automação Industrial & Desenvolvedor Front-end</p>
                         <p class="text-muted small mb-3">Garante a eficiência operacional, manutenção preventiva e suporte contínuo aos clientes.</p>
@@ -611,7 +610,7 @@
             <div class="mt-auto d-flex align-items-center pt-3 border-top border-white border-opacity-15">
                 <div>
                     <h6 class="fw-bold text-white mb-0">Matheus Viera</h6>
-                    <p class="text-info small mb-0">Engenheiro de Planta</p>
+                    <p class="text-info small mb-0">Engenheira de Planta</p>
                 </div>
                 <span class="ms-auto badge bg-success text-white rounded-pill px-2 py-1" style="font-size: 0.7rem;">Verificado</span>
             </div>
